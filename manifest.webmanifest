@@ -1,0 +1,15 @@
+{
+  "name": "PIGMY · 관리팀 업무 허브",
+  "short_name": "PIGMY",
+  "description": "관리팀 월간 업무 허브",
+  "lang": "ko",
+  "start_url": "./#/index",
+  "scope": "./",
+  "display": "standalone",
+  "display_override": ["window-controls-overlay", "standalone"],
+  "background_color": "#f6f6f4",
+  "theme_color": "#ffffff",
+  "icons": [
+    { "src": "brand/pigmy-favicon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" }
+  ]
+}
