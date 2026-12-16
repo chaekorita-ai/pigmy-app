@@ -1,0 +1,1 @@
+import{readDoc as e}from"./docread-D6ADo_v5.js";async function t(t,n){let r=await e(t,{note:n}),i=r.method===`ocr`?`ocr`:`text`;return{text:r.text,method:r.text.trim()?i:`none`}}export{t as extractPdf};
